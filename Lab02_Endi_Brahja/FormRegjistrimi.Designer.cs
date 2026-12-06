@@ -262,6 +262,7 @@
             btnRegjistro.TabIndex = 9;
             btnRegjistro.Text = "Regjistro";
             btnRegjistro.UseVisualStyleBackColor = true;
+            btnRegjistro.Click += btnRegjistro_Click;
             // 
             // btnPastro
             // 
@@ -271,6 +272,7 @@
             btnPastro.TabIndex = 10;
             btnPastro.Text = "Pastro";
             btnPastro.UseVisualStyleBackColor = true;
+            btnPastro.Click += btnPastro_Click;
             // 
             // lstStudentet
             // 

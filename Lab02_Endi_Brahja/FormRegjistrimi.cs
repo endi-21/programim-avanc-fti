@@ -79,7 +79,7 @@ namespace Lab02_Endi_Brahja
         {
             if (!Regex.IsMatch(txtEmail.Text, @"^[^@\s]+@[^@\s]+\.[^@\s]+$"))
             {
-                errorProvider.SetError(txtEmail, "Email nuk është i vlefshem");
+                errorProvider.SetError(txtEmail, "Email nuk eshte i vlefshem");
                 e.Cancel = true;
             }
             else
@@ -105,6 +105,75 @@ namespace Lab02_Endi_Brahja
             }
 
             errorProvider.SetError(txtMosha, string.Empty);
+        }
+        private void PastroFormen()
+        {
+            txtEmri.Clear();
+            txtMbiemri.Clear();
+            txtEmail.Clear();
+            txtMosha.Clear();
+
+            rbBachelor.Checked = false;
+            rbMaster.Checked = false;
+            rbDoktorature.Checked = false;
+
+            chkWeb.Checked = false;
+            chkDesktop.Checked = false;
+            chkDatabaza.Checked = false;
+            chkKushtet.Checked = false;
+
+            errorProvider.Clear();
+            PerditesoProgresin();
+        }
+
+        private void btnRegjistro_Click(object sender, EventArgs e)
+        {
+            if (!ValidateChildren())
+            {
+                MessageBox.Show("Korrigjoni fushat me gabime.", "Gabim");
+                return;
+            }
+
+            if (pbProgresi.Value < 100)
+            {
+                MessageBox.Show("Plotesoni te gjitha fushat.", "Gabim");
+                return;
+            }
+
+            int.TryParse(txtMosha.Text, out int mosha);
+
+            var studenti = new Studenti
+            {
+                Emri = txtEmri.Text.Trim(),
+                Mbiemri = txtMbiemri.Text.Trim(),
+                Email = txtEmail.Text.Trim(),
+                Mosha = mosha
+            };
+
+            if (rbBachelor.Checked) studenti.Niveli = "Bachelor";
+            else if (rbMaster.Checked) studenti.Niveli = "Master";
+            else studenti.Niveli = "Doktorature";
+
+            if (chkWeb.Checked) studenti.Interesat.Add("Web");
+            if (chkDesktop.Checked) studenti.Interesat.Add("Desktop");
+            if (chkDatabaza.Checked) studenti.Interesat.Add("Databaza");
+
+            lstStudentet.Items.Add(studenti);
+
+            PastroFormen();
+            labelProgresi.Text = "Plotesuar 0% - studenti u regjistrua";
+        }
+
+        private void btnPastro_Click(object sender, EventArgs e)
+        {
+            var pergjigja = MessageBox.Show(
+            "A doni ta pastroni formen?",
+            "Konfirmim",
+            MessageBoxButtons.YesNo,
+            MessageBoxIcon.Question);
+
+            if (pergjigja == DialogResult.Yes)
+                PastroFormen();
         }
     }
 }
