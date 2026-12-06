@@ -1,8 +1,8 @@
 namespace Lab03_CS
 {
-    public partial class Form1 : Form
+    public partial class FormLevizja : Form
     {
-        public Form1()
+        public FormLevizja()
         {
             InitializeComponent();
         }
