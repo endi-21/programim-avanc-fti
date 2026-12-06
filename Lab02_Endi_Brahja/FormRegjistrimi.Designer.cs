@@ -66,6 +66,7 @@
             toolTip.SetToolTip(txtEmri, "Vetem shkronja");
             txtEmri.TextChanged += Fusha_Changed;
             txtEmri.KeyPress += VetemShkronja_KeyPress;
+            txtEmri.Validating += FushaDetyrueshme_Validating;
             // 
             // labelEmri
             // 
@@ -94,6 +95,7 @@
             toolTip.SetToolTip(txtMbiemri, "Vetem shkronja");
             txtMbiemri.TextChanged += Fusha_Changed;
             txtMbiemri.KeyPress += VetemShkronja_KeyPress;
+            txtMbiemri.Validating += FushaDetyrueshme_Validating;
             // 
             // labelMosha
             // 
@@ -113,6 +115,7 @@
             toolTip.SetToolTip(txtMosha, "Nga 16 ne 100");
             txtMosha.TextChanged += Fusha_Changed;
             txtMosha.KeyPress += VetemNumra_KeyPress;
+            txtMosha.Validating += txtMosha_Validating;
             // 
             // txtEmail
             // 
@@ -122,6 +125,7 @@
             txtEmail.TabIndex = 2;
             toolTip.SetToolTip(txtEmail, "psh: emri.mbiemri@fti.edu.al");
             txtEmail.TextChanged += Fusha_Changed;
+            txtEmail.Validating += txtEmail_Validating;
             // 
             // labelEmail
             // 
@@ -285,6 +289,7 @@
             AcceptButton = btnRegjistro;
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoValidate = AutoValidate.EnableAllowFocusChange;
             CancelButton = btnPastro;
             ClientSize = new Size(584, 759);
             Controls.Add(lstStudentet);
