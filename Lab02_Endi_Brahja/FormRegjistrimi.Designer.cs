@@ -45,7 +45,6 @@
             labelInteresat = new Label();
             chkDesktop = new CheckBox();
             chkDatabaza = new CheckBox();
-            labelKushtet = new Label();
             chkKushtet = new CheckBox();
             pbProgresi = new ProgressBar();
             labelProgresi = new Label();
@@ -90,7 +89,7 @@
             txtMbiemri.Location = new Point(145, 41);
             txtMbiemri.Name = "txtMbiemri";
             txtMbiemri.Size = new Size(100, 23);
-            txtMbiemri.TabIndex = 2;
+            txtMbiemri.TabIndex = 1;
             toolTip.SetToolTip(txtMbiemri, "Vetem shkronja");
             // 
             // labelMosha
@@ -107,7 +106,7 @@
             txtMosha.Location = new Point(145, 99);
             txtMosha.Name = "txtMosha";
             txtMosha.Size = new Size(100, 23);
-            txtMosha.TabIndex = 4;
+            txtMosha.TabIndex = 3;
             toolTip.SetToolTip(txtMosha, "Numer");
             // 
             // txtEmail
@@ -115,7 +114,7 @@
             txtEmail.Location = new Point(145, 70);
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(100, 23);
-            txtEmail.TabIndex = 6;
+            txtEmail.TabIndex = 2;
             toolTip.SetToolTip(txtEmail, "psh: emri.mbiemri@fti.edu.al");
             txtEmail.TextChanged += textBox1_TextChanged;
             // 
@@ -136,7 +135,7 @@
             grpNiveli.Location = new Point(74, 140);
             grpNiveli.Name = "grpNiveli";
             grpNiveli.Size = new Size(230, 84);
-            grpNiveli.TabIndex = 8;
+            grpNiveli.TabIndex = 4;
             grpNiveli.TabStop = false;
             grpNiveli.Text = "Niveli i studimeve";
             // 
@@ -180,7 +179,7 @@
             chkWeb.Location = new Point(151, 249);
             chkWeb.Name = "chkWeb";
             chkWeb.Size = new Size(50, 19);
-            chkWeb.TabIndex = 9;
+            chkWeb.TabIndex = 5;
             chkWeb.Text = "Web";
             chkWeb.UseVisualStyleBackColor = true;
             // 
@@ -199,7 +198,7 @@
             chkDesktop.Location = new Point(151, 274);
             chkDesktop.Name = "chkDesktop";
             chkDesktop.Size = new Size(69, 19);
-            chkDesktop.TabIndex = 11;
+            chkDesktop.TabIndex = 6;
             chkDesktop.Text = "Desktop";
             chkDesktop.UseVisualStyleBackColor = true;
             // 
@@ -209,17 +208,9 @@
             chkDatabaza.Location = new Point(151, 299);
             chkDatabaza.Name = "chkDatabaza";
             chkDatabaza.Size = new Size(74, 19);
-            chkDatabaza.TabIndex = 12;
+            chkDatabaza.TabIndex = 7;
             chkDatabaza.Text = "Databaza";
             chkDatabaza.UseVisualStyleBackColor = true;
-            // 
-            // labelKushtet
-            // 
-            labelKushtet.AutoSize = true;
-            labelKushtet.Location = new Point(62, 342);
-            labelKushtet.Name = "labelKushtet";
-            labelKushtet.Size = new Size(0, 15);
-            labelKushtet.TabIndex = 13;
             // 
             // chkKushtet
             // 
@@ -227,7 +218,7 @@
             chkKushtet.Location = new Point(122, 338);
             chkKushtet.Name = "chkKushtet";
             chkKushtet.Size = new Size(103, 19);
-            chkKushtet.TabIndex = 14;
+            chkKushtet.TabIndex = 8;
             chkKushtet.Text = "Pranoj Kushtet";
             chkKushtet.UseVisualStyleBackColor = true;
             // 
@@ -253,17 +244,16 @@
             btnRegjistro.Location = new Point(263, 342);
             btnRegjistro.Name = "btnRegjistro";
             btnRegjistro.Size = new Size(75, 23);
-            btnRegjistro.TabIndex = 17;
+            btnRegjistro.TabIndex = 9;
             btnRegjistro.Text = "Regjistro";
             btnRegjistro.UseVisualStyleBackColor = true;
             // 
             // btnPastro
             // 
-            btnPastro.Enabled = false;
             btnPastro.Location = new Point(344, 342);
             btnPastro.Name = "btnPastro";
             btnPastro.Size = new Size(75, 23);
-            btnPastro.TabIndex = 18;
+            btnPastro.TabIndex = 10;
             btnPastro.Text = "Pastro";
             btnPastro.UseVisualStyleBackColor = true;
             // 
@@ -273,7 +263,7 @@
             lstStudentet.Location = new Point(31, 471);
             lstStudentet.Name = "lstStudentet";
             lstStudentet.Size = new Size(120, 94);
-            lstStudentet.TabIndex = 19;
+            lstStudentet.TabIndex = 11;
             // 
             // errorProvider
             // 
@@ -292,7 +282,6 @@
             Controls.Add(labelProgresi);
             Controls.Add(pbProgresi);
             Controls.Add(chkKushtet);
-            Controls.Add(labelKushtet);
             Controls.Add(chkDatabaza);
             Controls.Add(chkDesktop);
             Controls.Add(labelInteresat);
@@ -333,7 +322,6 @@
         private CheckBox chkWeb;
         private CheckBox chkDesktop;
         private CheckBox chkDatabaza;
-        private Label labelKushtet;
         private CheckBox chkKushtet;
         private ProgressBar pbProgresi;
         private Label labelProgresi;
