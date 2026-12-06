@@ -7,7 +7,7 @@ Forma "Regjistrimi i studentit" merr emrin, mbiemrin, email-in, moshen, nivelin 
 
 ## Hapat per ekzekutim
 1. Hap `Lab02_Endi_Brahja.slnx` ne Visual Studio.
-2. Shtyp butonin e gjelber Start (ose `dotnet run` ne kete dosje).
+2. Shtyp butonin e gjelber Start (ose `dotnet run` ne kete directory).
 
 ## Si funksionon
 Progresi llogaritet nga 7 kushte: Emri, Mbiemri, Email, Mosha, niveli i zgjedhur, te pakten 2 interesa dhe "Pranoj kushtet". Perqindja = kushte te plotesuara * 100 / 7. Ngjyra e label-it: e kuqe nen 50%, portokalli nen 100%, jeshile ne 100%.
@@ -45,4 +45,3 @@ Enter = Regjistro (`AcceptButton`), Esc = Pastro (`CancelButton`).
 ## Shenime
 - Te dhenat mbahen vetem ne memorie. Kur mbyllet programi, lista humbet.
 - Nese eshte zgjedhur vetem 1 interes dhe asgje tjeter, progresi mbetet 0%, prandaj forma mbyllet pa pyetur.
-- Punuar ne macOS: Windows Forms punon vetem ne Windows, prandaj perdora Windows 11 ARM ne UTM me Visual Studio 2026.
