@@ -64,7 +64,7 @@
             txtEmri.Size = new Size(100, 23);
             txtEmri.TabIndex = 0;
             toolTip.SetToolTip(txtEmri, "Vetem shkronja");
-            txtEmri.TextChanged += txtEmri_TextChanged;
+            txtEmri.TextChanged += Fusha_Changed;
             // 
             // labelEmri
             // 
@@ -91,6 +91,7 @@
             txtMbiemri.Size = new Size(100, 23);
             txtMbiemri.TabIndex = 1;
             toolTip.SetToolTip(txtMbiemri, "Vetem shkronja");
+            txtMbiemri.TextChanged += Fusha_Changed;
             // 
             // labelMosha
             // 
@@ -108,6 +109,7 @@
             txtMosha.Size = new Size(100, 23);
             txtMosha.TabIndex = 3;
             toolTip.SetToolTip(txtMosha, "Numer");
+            txtMosha.TextChanged += Fusha_Changed;
             // 
             // txtEmail
             // 
@@ -116,7 +118,7 @@
             txtEmail.Size = new Size(100, 23);
             txtEmail.TabIndex = 2;
             toolTip.SetToolTip(txtEmail, "psh: emri.mbiemri@fti.edu.al");
-            txtEmail.TextChanged += textBox1_TextChanged;
+            txtEmail.TextChanged += Fusha_Changed;
             // 
             // labelEmail
             // 
@@ -149,6 +151,7 @@
             rbBachelor.TabStop = true;
             rbBachelor.Text = "Bachelor";
             rbBachelor.UseVisualStyleBackColor = true;
+            rbBachelor.CheckedChanged += Fusha_Changed;
             // 
             // rbMaster
             // 
@@ -160,6 +163,7 @@
             rbMaster.TabStop = true;
             rbMaster.Text = "Master";
             rbMaster.UseVisualStyleBackColor = true;
+            rbMaster.CheckedChanged += Fusha_Changed;
             // 
             // rbDoktorature
             // 
@@ -171,7 +175,7 @@
             rbDoktorature.TabStop = true;
             rbDoktorature.Text = "Doktorature";
             rbDoktorature.UseVisualStyleBackColor = true;
-            rbDoktorature.CheckedChanged += radioButton2_CheckedChanged;
+            rbDoktorature.CheckedChanged += Fusha_Changed;
             // 
             // chkWeb
             // 
@@ -182,6 +186,7 @@
             chkWeb.TabIndex = 5;
             chkWeb.Text = "Web";
             chkWeb.UseVisualStyleBackColor = true;
+            chkWeb.CheckedChanged += Fusha_Changed;
             // 
             // labelInteresat
             // 
@@ -201,6 +206,7 @@
             chkDesktop.TabIndex = 6;
             chkDesktop.Text = "Desktop";
             chkDesktop.UseVisualStyleBackColor = true;
+            chkDesktop.CheckedChanged += Fusha_Changed;
             // 
             // chkDatabaza
             // 
@@ -211,6 +217,7 @@
             chkDatabaza.TabIndex = 7;
             chkDatabaza.Text = "Databaza";
             chkDatabaza.UseVisualStyleBackColor = true;
+            chkDatabaza.CheckedChanged += Fusha_Changed;
             // 
             // chkKushtet
             // 
@@ -221,6 +228,7 @@
             chkKushtet.TabIndex = 8;
             chkKushtet.Text = "Pranoj Kushtet";
             chkKushtet.UseVisualStyleBackColor = true;
+            chkKushtet.CheckedChanged += Fusha_Changed;
             // 
             // pbProgresi
             // 

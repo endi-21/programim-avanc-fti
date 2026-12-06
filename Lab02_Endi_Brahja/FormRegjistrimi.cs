@@ -7,23 +7,9 @@ namespace Lab02_Endi_Brahja
             InitializeComponent();
         }
 
-        private void txtEmri_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void FormRegjistrimi_Load(object sender, EventArgs e)
-        {
-
-        }
 
 
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void radioButton2_CheckedChanged(object sender, EventArgs e)
+        private void Fusha_Changed(object sender, EventArgs e)
         {
 
         }
