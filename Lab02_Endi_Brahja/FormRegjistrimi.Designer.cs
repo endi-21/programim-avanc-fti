@@ -315,6 +315,8 @@
             Controls.Add(txtEmri);
             Name = "FormRegjistrimi";
             Text = "Regjistrimi i studentit";
+            FormClosing += FormRegjistrimi_FormClosing;
+            Load += FormRegjistrimi_Load;
             grpNiveli.ResumeLayout(false);
             grpNiveli.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)errorProvider).EndInit();

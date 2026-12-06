@@ -175,5 +175,25 @@ namespace Lab02_Endi_Brahja
             if (pergjigja == DialogResult.Yes)
                 PastroFormen();
         }
+
+        private void FormRegjistrimi_FormClosing(object sender, FormClosingEventArgs e)
+        {
+            if (pbProgresi.Value == 0)
+                return;
+
+            var pergjigja = MessageBox.Show(
+                "Keni te dhena te paruajtura. Doni ta mbyllni formen?",
+                "Konfirmim",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Warning);
+
+            if (pergjigja == DialogResult.No)
+                e.Cancel = true;
+        }
+
+        private void FormRegjistrimi_Load(object sender, EventArgs e)
+        {
+            PerditesoProgresin();
+        }
     }
 }
