@@ -38,9 +38,9 @@
             txtEmail = new TextBox();
             labelEmail = new Label();
             grpNiveli = new GroupBox();
-            rbBachelor = new RadioButton();
-            rbMaster = new RadioButton();
             rbDoktorature = new RadioButton();
+            rbMaster = new RadioButton();
+            rbBachelor = new RadioButton();
             chkWeb = new CheckBox();
             labelInteresat = new Label();
             chkDesktop = new CheckBox();
@@ -61,10 +61,11 @@
             // 
             txtEmri.Location = new Point(145, 12);
             txtEmri.Name = "txtEmri";
-            txtEmri.Size = new Size(100, 23);
+            txtEmri.Size = new Size(202, 23);
             txtEmri.TabIndex = 0;
             toolTip.SetToolTip(txtEmri, "Vetem shkronja");
             txtEmri.TextChanged += Fusha_Changed;
+            txtEmri.KeyPress += VetemShkronja_KeyPress;
             // 
             // labelEmri
             // 
@@ -88,10 +89,11 @@
             // 
             txtMbiemri.Location = new Point(145, 41);
             txtMbiemri.Name = "txtMbiemri";
-            txtMbiemri.Size = new Size(100, 23);
+            txtMbiemri.Size = new Size(202, 23);
             txtMbiemri.TabIndex = 1;
             toolTip.SetToolTip(txtMbiemri, "Vetem shkronja");
             txtMbiemri.TextChanged += Fusha_Changed;
+            txtMbiemri.KeyPress += VetemShkronja_KeyPress;
             // 
             // labelMosha
             // 
@@ -106,16 +108,17 @@
             // 
             txtMosha.Location = new Point(145, 99);
             txtMosha.Name = "txtMosha";
-            txtMosha.Size = new Size(100, 23);
+            txtMosha.Size = new Size(56, 23);
             txtMosha.TabIndex = 3;
-            toolTip.SetToolTip(txtMosha, "Numer");
+            toolTip.SetToolTip(txtMosha, "Nga 16 ne 100");
             txtMosha.TextChanged += Fusha_Changed;
+            txtMosha.KeyPress += VetemNumra_KeyPress;
             // 
             // txtEmail
             // 
             txtEmail.Location = new Point(145, 70);
             txtEmail.Name = "txtEmail";
-            txtEmail.Size = new Size(100, 23);
+            txtEmail.Size = new Size(202, 23);
             txtEmail.TabIndex = 2;
             toolTip.SetToolTip(txtEmail, "psh: emri.mbiemri@fti.edu.al");
             txtEmail.TextChanged += Fusha_Changed;
@@ -141,17 +144,17 @@
             grpNiveli.TabStop = false;
             grpNiveli.Text = "Niveli i studimeve";
             // 
-            // rbBachelor
+            // rbDoktorature
             // 
-            rbBachelor.AutoSize = true;
-            rbBachelor.Location = new Point(133, 12);
-            rbBachelor.Name = "rbBachelor";
-            rbBachelor.Size = new Size(71, 19);
-            rbBachelor.TabIndex = 0;
-            rbBachelor.TabStop = true;
-            rbBachelor.Text = "Bachelor";
-            rbBachelor.UseVisualStyleBackColor = true;
-            rbBachelor.CheckedChanged += Fusha_Changed;
+            rbDoktorature.AutoSize = true;
+            rbDoktorature.Location = new Point(133, 62);
+            rbDoktorature.Name = "rbDoktorature";
+            rbDoktorature.Size = new Size(88, 19);
+            rbDoktorature.TabIndex = 2;
+            rbDoktorature.TabStop = true;
+            rbDoktorature.Text = "Doktorature";
+            rbDoktorature.UseVisualStyleBackColor = true;
+            rbDoktorature.CheckedChanged += Fusha_Changed;
             // 
             // rbMaster
             // 
@@ -165,17 +168,17 @@
             rbMaster.UseVisualStyleBackColor = true;
             rbMaster.CheckedChanged += Fusha_Changed;
             // 
-            // rbDoktorature
+            // rbBachelor
             // 
-            rbDoktorature.AutoSize = true;
-            rbDoktorature.Location = new Point(133, 62);
-            rbDoktorature.Name = "rbDoktorature";
-            rbDoktorature.Size = new Size(88, 19);
-            rbDoktorature.TabIndex = 2;
-            rbDoktorature.TabStop = true;
-            rbDoktorature.Text = "Doktorature";
-            rbDoktorature.UseVisualStyleBackColor = true;
-            rbDoktorature.CheckedChanged += Fusha_Changed;
+            rbBachelor.AutoSize = true;
+            rbBachelor.Location = new Point(133, 12);
+            rbBachelor.Name = "rbBachelor";
+            rbBachelor.Size = new Size(71, 19);
+            rbBachelor.TabIndex = 0;
+            rbBachelor.TabStop = true;
+            rbBachelor.Text = "Bachelor";
+            rbBachelor.UseVisualStyleBackColor = true;
+            rbBachelor.CheckedChanged += Fusha_Changed;
             // 
             // chkWeb
             // 
